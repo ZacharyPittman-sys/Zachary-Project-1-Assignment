@@ -11,6 +11,12 @@ h1 {
   margin-bottom: 0;
 }
 
+/* This is to stop my Reference page from stretching on phone screens */
+a, p, td {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
 /* Learned from https://www.w3schools.com/css/css_grid.asp */
 .container {
   display: grid;
@@ -56,6 +62,11 @@ margin: 20px 0;
 img.founder {
 width: 100px;
 height: 100px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 /* top and bottom are for links in Table of Content */
