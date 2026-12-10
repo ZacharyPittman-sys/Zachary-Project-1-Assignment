@@ -138,6 +138,11 @@ input[type="submit"], input[type="reset"] {
     overflow-x: auto;
   }
 
+    th, td {
+    min-width: 180px;
+    vertical-align: top;
+  }
+  
   .readText {
     line-height: 1.4;
     padding: 2px 15px;
