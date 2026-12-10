@@ -77,9 +77,9 @@ const feedbackb = anyInput.closest(".question").querySelector(".feedback");
     const textInput = document.querySelector(`input[name="${question}"]`);
     if (textInput && textInput.value.trim().toLowerCase() === correctAnswer.toLowerCase()) {
       numCount += points;
-       feedbackb.innerHTML = `<span class="pass-color">You got it Right!</span>`;
+       feedbackb.innerHTML = `<span class="pass-color">You got it Right! (${points}/${points} point)</span>`;
     } else {
-      feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! The answer was ${correctAnswer}.</span>`;
+      feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! (0/${points} point) The answer was ${correctAnswer}.</span>`;
     }
   } 
   
@@ -94,9 +94,9 @@ const feedbackb = anyInput.closest(".question").querySelector(".feedback");
 
         if (isAllCorrect) {
           numCount += points;
-           feedbackb.innerHTML = `<span class="pass-color">You got it Right!</span>`;
+           feedbackb.innerHTML = `<span class="pass-color">You got it Right! (${points}/${points} point)</span>`;
         } else {
-          feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! The answer is World Wide Web Consortium and Web Science Trust.</span>`;
+          feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! (0/${points} point) The answer is World Wide Web Consortium and Web Science Trust.</span>`;
         }
       } 
   
