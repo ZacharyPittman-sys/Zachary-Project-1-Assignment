@@ -96,7 +96,8 @@ margin: 0 auto;
 
 @media (max-width: 767px) {
   
-  .container {
+ .container {
+    grid-template-columns: 1fr;
     width: 100%;
   }
 
