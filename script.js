@@ -35,7 +35,7 @@ const numQuestions = 10;
       b.textContent = "";
     });
 });
-  // This goes over the submit button and stops the timer as well as showing the remaining time and the time that passed since you begun.
+  // This goes over the submit button and stops the timer as well as showing the remaining time and the time that passed since you begun in the correct way.
  document.getElementById("quiz").addEventListener("submit", function(event) {
    event.preventDefault();
    clearTimeout(quizTimer);
@@ -112,7 +112,7 @@ const feedbackb = anyInput.closest(".question").querySelector(".feedback");
    
    document.getElementById("result").innerHTML += `<br>This can also be seen as ${numCount} out of ${numQuestions}!`;
 
-   document.getElementById("result").innerHTML += `<br>You have ${timeRemaining / 1000} seconds left on the quiz out of 10 minutes.`;
+   document.getElementById("result").innerHTML += `<br>Completion time spent: ${secondsSpent} seconds (${secondsRemaining} seconds remaining out of 10 minutes).`;
  });
  
 
