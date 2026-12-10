@@ -38,10 +38,11 @@ const numQuestions = 10;
   // This goes over the submit button and stops the timer as well as showing the remaining time and the time that passed since you begun.
  document.getElementById("quiz").addEventListener("submit", function(event) {
    event.preventDefault();
-   
+   clearTimeout(quizTimer);
    const timePassed = Date.now() - startTime;
-const timeRemaining = timeLimit - timePassed;
-
+const timeRemaining = Math.max(0, timeLimit - timePassed);
+const secondsSpent = (timePassed / 1000).toFixed(1);
+const secondsRemaining = (timeRemaining / 1000).toFixed(1);
    // This turns off your inputs so you can't change your answers after seeing the results without pressing the reset button!
    const allInputs = document.querySelectorAll("#quiz input");
    allInputs.forEach(function(input) {
@@ -63,9 +64,9 @@ const feedbackb = anyInput.closest(".question").querySelector(".feedback");
     if (!Array.isArray(correctAnswer) && !document.querySelector(`input[name="${question}"][type="text"]`)) {
       if (selected && selected.value === quizAnswers[question].correct) {
         numCount += quizAnswers[question].points;
-        feedbackb.innerHTML = `<span class="pass-color">You got it Right!</span>`;
+        feedbackb.innerHTML = `<span class="pass-color">You got it Right! (${points}/${points} point)</span>`;
       } else {
-        feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! The answer was ${correctAnswer}.</span>`;
+        feedbackb.innerHTML = `<span class="fail-color">You got it Wrong! (0/${points} point) The answer was ${correctAnswer}.</span>`;
     }
     }
 
