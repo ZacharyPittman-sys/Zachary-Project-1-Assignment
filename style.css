@@ -13,12 +13,12 @@ h1 {
 
 /* Learned from https://www.w3schools.com/css/css_grid.asp */
 .container {
-display: grid;
-grid-template-columns: 1fr;
-width: fit-content;
-max-width: 100%;
-background-color: #bfefff;
-padding: 2px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  max-width: 100%;
+  background-color: #bfefff;
+  padding: 2px;
 }
 
 p.name {
